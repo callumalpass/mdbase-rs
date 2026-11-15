@@ -1,3 +1,5 @@
+> **Archived (November 2026).** This is the deprecated legacy mdbase engine. It is not maintained and is not the reference implementation. The current engine is the runtime in [mdbase-dev/mdbase-connect](https://github.com/mdbase-dev/mdbase-connect/tree/main/runtime).
+
 # mdbase-rs
 
 > [!WARNING]
